@@ -1,0 +1,10 @@
+{
+  "name": "Happy New Year, Kayra",
+  "short_name": "For Kayra",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#231813",
+  "theme_color": "#2D1E17"
+}
